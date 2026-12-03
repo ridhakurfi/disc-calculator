@@ -29,7 +29,7 @@
 import tkinter as tk
 
 root = tk.Tk()
-root.title("Desktop Calculator Application")
+root.title("Calculator Application")
 root.geometry("400x500")
 
 price_label = tk.Label(root, text="Original Price:")
